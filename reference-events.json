@@ -1,0 +1,2026 @@
+{
+  "re2ss_catalogue_mem_2": {
+    "history": [
+      13
+    ],
+    "lstm": [],
+    "fusion": [
+      13
+    ]
+  },
+  "re2ss_catalogue_mem_3": {
+    "history": [
+      17
+    ],
+    "lstm": [],
+    "fusion": [
+      17
+    ]
+  },
+  "re2ss_catalogue_disk_2": {
+    "history": [
+      -276,
+      -192,
+      -92
+    ],
+    "lstm": [],
+    "fusion": [
+      -276,
+      -192,
+      -92
+    ]
+  },
+  "re2ss_catalogue_disk_3": {
+    "history": [
+      17
+    ],
+    "lstm": [],
+    "fusion": [
+      17
+    ]
+  },
+  "re2ss_catalogue_socket_2": {
+    "history": [
+      16
+    ],
+    "lstm": [],
+    "fusion": [
+      16
+    ]
+  },
+  "re2ss_catalogue_socket_3": {
+    "history": [
+      15
+    ],
+    "lstm": [],
+    "fusion": [
+      15
+    ]
+  },
+  "re2ss_catalogue_delay_2": {
+    "history": [
+      22
+    ],
+    "lstm": [],
+    "fusion": [
+      22
+    ]
+  },
+  "re2ss_catalogue_delay_3": {
+    "history": [
+      15
+    ],
+    "lstm": [],
+    "fusion": [
+      15
+    ]
+  },
+  "re2ss_catalogue_loss_2": {
+    "history": [
+      17,
+      296
+    ],
+    "lstm": [],
+    "fusion": [
+      17,
+      296
+    ]
+  },
+  "re2ss_catalogue_loss_3": {
+    "history": [
+      -203,
+      18,
+      267
+    ],
+    "lstm": [],
+    "fusion": [
+      -203,
+      18,
+      267
+    ]
+  },
+  "re2ss_carts_disk_3": {
+    "history": [
+      16
+    ],
+    "lstm": [],
+    "fusion": [
+      16
+    ]
+  },
+  "re2ss_carts_socket_2": {
+    "history": [
+      26
+    ],
+    "lstm": [],
+    "fusion": [
+      26
+    ]
+  },
+  "re2ss_carts_socket_3": {
+    "history": [
+      23
+    ],
+    "lstm": [],
+    "fusion": [
+      23
+    ]
+  },
+  "re2ss_carts_delay_2": {
+    "history": [
+      -27,
+      47
+    ],
+    "lstm": [],
+    "fusion": [
+      -27,
+      47
+    ]
+  },
+  "re2ss_carts_delay_3": {
+    "history": [
+      154
+    ],
+    "lstm": [],
+    "fusion": [
+      154
+    ]
+  },
+  "re2ss_carts_loss_2": {
+    "history": [
+      -71,
+      -7,
+      16,
+      188
+    ],
+    "lstm": [],
+    "fusion": [
+      -71,
+      -7,
+      16,
+      188
+    ]
+  },
+  "re2ss_carts_loss_3": {
+    "history": [],
+    "lstm": [],
+    "fusion": []
+  },
+  "re2ss_orders_cpu_2": {
+    "history": [
+      39
+    ],
+    "lstm": [],
+    "fusion": [
+      39
+    ]
+  },
+  "re2ss_orders_cpu_3": {
+    "history": [],
+    "lstm": [],
+    "fusion": []
+  },
+  "re2ss_orders_mem_2": {
+    "history": [
+      17,
+      86,
+      147,
+      203,
+      230,
+      277
+    ],
+    "lstm": [],
+    "fusion": [
+      17,
+      86,
+      147,
+      203,
+      230,
+      277
+    ]
+  },
+  "re2ss_orders_mem_3": {
+    "history": [],
+    "lstm": [],
+    "fusion": []
+  },
+  "re2ss_orders_socket_2": {
+    "history": [
+      26
+    ],
+    "lstm": [],
+    "fusion": [
+      26
+    ]
+  },
+  "re2ss_orders_socket_3": {
+    "history": [
+      33
+    ],
+    "lstm": [],
+    "fusion": [
+      33
+    ]
+  },
+  "re2ss_orders_delay_2": {
+    "history": [
+      -211,
+      -118,
+      -44,
+      27
+    ],
+    "lstm": [],
+    "fusion": [
+      -211,
+      -118,
+      -44,
+      27
+    ]
+  },
+  "re2ss_orders_delay_3": {
+    "history": [
+      28
+    ],
+    "lstm": [],
+    "fusion": [
+      28
+    ]
+  },
+  "re2ss_orders_loss_2": {
+    "history": [
+      32,
+      256
+    ],
+    "lstm": [],
+    "fusion": [
+      32,
+      256
+    ]
+  },
+  "re2ss_orders_loss_3": {
+    "history": [
+      20,
+      138,
+      214,
+      282
+    ],
+    "lstm": [],
+    "fusion": [
+      20,
+      138,
+      214,
+      282
+    ]
+  },
+  "re2ss_payment_cpu_2": {
+    "history": [
+      20
+    ],
+    "lstm": [],
+    "fusion": [
+      20
+    ]
+  },
+  "re2ss_payment_cpu_3": {
+    "history": [
+      22
+    ],
+    "lstm": [],
+    "fusion": [
+      22
+    ]
+  },
+  "re2ss_payment_mem_2": {
+    "history": [
+      8
+    ],
+    "lstm": [],
+    "fusion": [
+      8
+    ]
+  },
+  "re2ss_payment_mem_3": {
+    "history": [
+      20
+    ],
+    "lstm": [],
+    "fusion": [
+      20
+    ]
+  },
+  "re2ss_payment_disk_2": {
+    "history": [
+      21
+    ],
+    "lstm": [],
+    "fusion": [
+      21
+    ]
+  },
+  "re2ss_payment_disk_3": {
+    "history": [
+      6
+    ],
+    "lstm": [],
+    "fusion": [
+      6
+    ]
+  },
+  "re2ss_payment_socket_2": {
+    "history": [
+      20
+    ],
+    "lstm": [],
+    "fusion": [
+      20
+    ]
+  },
+  "re2ss_payment_socket_3": {
+    "history": [
+      16
+    ],
+    "lstm": [],
+    "fusion": [
+      16
+    ]
+  },
+  "re2ss_payment_delay_2": {
+    "history": [
+      25
+    ],
+    "lstm": [],
+    "fusion": [
+      25
+    ]
+  },
+  "re2ss_payment_delay_3": {
+    "history": [
+      19
+    ],
+    "lstm": [],
+    "fusion": [
+      19
+    ]
+  },
+  "re2ss_payment_loss_2": {
+    "history": [
+      60,
+      257
+    ],
+    "lstm": [],
+    "fusion": [
+      60,
+      257
+    ]
+  },
+  "re2ss_payment_loss_3": {
+    "history": [
+      46
+    ],
+    "lstm": [],
+    "fusion": [
+      46
+    ]
+  },
+  "re2ss_user_cpu_2": {
+    "history": [
+      9
+    ],
+    "lstm": [],
+    "fusion": [
+      9
+    ]
+  },
+  "re2ss_user_cpu_3": {
+    "history": [
+      -243,
+      26
+    ],
+    "lstm": [],
+    "fusion": [
+      -243,
+      26
+    ]
+  },
+  "re2ss_user_mem_2": {
+    "history": [
+      -40,
+      10
+    ],
+    "lstm": [],
+    "fusion": [
+      -40,
+      10
+    ]
+  },
+  "re2ss_user_mem_3": {
+    "history": [
+      9
+    ],
+    "lstm": [],
+    "fusion": [
+      9
+    ]
+  },
+  "re2ss_user_disk_2": {
+    "history": [
+      21
+    ],
+    "lstm": [],
+    "fusion": [
+      21
+    ]
+  },
+  "re2ss_user_disk_3": {
+    "history": [
+      11
+    ],
+    "lstm": [],
+    "fusion": [
+      11
+    ]
+  },
+  "re2ss_user_socket_2": {
+    "history": [
+      18
+    ],
+    "lstm": [],
+    "fusion": [
+      18
+    ]
+  },
+  "re2ss_user_socket_3": {
+    "history": [
+      26
+    ],
+    "lstm": [],
+    "fusion": [
+      26
+    ]
+  },
+  "re2ss_user_delay_2": {
+    "history": [
+      17
+    ],
+    "lstm": [],
+    "fusion": [
+      17
+    ]
+  },
+  "re2ss_user_delay_3": {
+    "history": [
+      13
+    ],
+    "lstm": [],
+    "fusion": [
+      13
+    ]
+  },
+  "re2ss_user_loss_2": {
+    "history": [
+      -192,
+      25,
+      185,
+      232,
+      247
+    ],
+    "lstm": [],
+    "fusion": [
+      -192,
+      25,
+      185,
+      232,
+      247
+    ]
+  },
+  "re2ss_user_loss_3": {
+    "history": [
+      29
+    ],
+    "lstm": [],
+    "fusion": [
+      29
+    ]
+  },
+  "re2ss_carts_disk_1": {
+    "history": [
+      35
+    ],
+    "lstm": [],
+    "fusion": [
+      35
+    ]
+  },
+  "re2ss_catalogue_mem_1": {
+    "history": [
+      5
+    ],
+    "lstm": [],
+    "fusion": [
+      5
+    ]
+  },
+  "re2ss_orders_mem_1": {
+    "history": [
+      26,
+      44
+    ],
+    "lstm": [],
+    "fusion": [
+      26,
+      44
+    ]
+  },
+  "re2ss_orders_disk_1": {
+    "history": [
+      20
+    ],
+    "lstm": [],
+    "fusion": [
+      20
+    ]
+  },
+  "re2ss_orders_disk_2": {
+    "history": [
+      52
+    ],
+    "lstm": [],
+    "fusion": [
+      52
+    ]
+  },
+  "re2ss_payment_mem_1": {
+    "history": [
+      12
+    ],
+    "lstm": [],
+    "fusion": [
+      12
+    ]
+  },
+  "re2ss_user_mem_1": {
+    "history": [
+      6
+    ],
+    "lstm": [],
+    "fusion": [
+      6
+    ]
+  },
+  "re2ss_carts_mem_1": {
+    "history": [
+      26,
+      69,
+      218,
+      244,
+      281
+    ],
+    "lstm": [],
+    "fusion": [
+      26,
+      69,
+      218,
+      244,
+      281
+    ]
+  },
+  "re2ss_orders_disk_3": {
+    "history": [
+      16,
+      108,
+      226
+    ],
+    "lstm": [],
+    "fusion": [
+      16,
+      108,
+      226
+    ]
+  },
+  "re2tt_ts-auth-service_loss_2": {
+    "history": [],
+    "lstm": [],
+    "fusion": []
+  },
+  "re2tt_ts-auth-service_loss_3": {
+    "history": [],
+    "lstm": [
+      146,
+      183,
+      230
+    ],
+    "fusion": [
+      146,
+      183,
+      230
+    ]
+  },
+  "re2tt_ts-order-service_cpu_2": {
+    "history": [],
+    "lstm": [
+      68,
+      70,
+      221,
+      249
+    ],
+    "fusion": [
+      68,
+      70,
+      221,
+      249
+    ]
+  },
+  "re2tt_ts-order-service_cpu_3": {
+    "history": [],
+    "lstm": [
+      40,
+      154,
+      227,
+      255
+    ],
+    "fusion": [
+      40,
+      154,
+      227,
+      255
+    ]
+  },
+  "re2tt_ts-order-service_disk_2": {
+    "history": [],
+    "lstm": [
+      -296,
+      -293,
+      -221,
+      -23
+    ],
+    "fusion": [
+      -296,
+      -293,
+      -221,
+      -23
+    ]
+  },
+  "re2tt_ts-order-service_disk_3": {
+    "history": [
+      24
+    ],
+    "lstm": [
+      -260,
+      6
+    ],
+    "fusion": [
+      -260,
+      6,
+      24
+    ]
+  },
+  "re2tt_ts-order-service_socket_2": {
+    "history": [],
+    "lstm": [
+      -195,
+      -192,
+      10
+    ],
+    "fusion": [
+      -195,
+      -192,
+      10
+    ]
+  },
+  "re2tt_ts-order-service_delay_2": {
+    "history": [],
+    "lstm": [
+      41
+    ],
+    "fusion": [
+      41
+    ]
+  },
+  "re2tt_ts-order-service_delay_3": {
+    "history": [],
+    "lstm": [
+      -295,
+      -290,
+      -285,
+      -280,
+      -277,
+      -272,
+      -264,
+      -262,
+      -259,
+      -204,
+      -156,
+      -152,
+      -147,
+      -46
+    ],
+    "fusion": [
+      -295,
+      -290,
+      -285,
+      -280,
+      -277,
+      -272,
+      -264,
+      -262,
+      -259,
+      -204,
+      -156,
+      -152,
+      -147,
+      -46
+    ]
+  },
+  "re2tt_ts-order-service_loss_2": {
+    "history": [],
+    "lstm": [],
+    "fusion": []
+  },
+  "re2tt_ts-order-service_loss_3": {
+    "history": [
+      125
+    ],
+    "lstm": [
+      -44,
+      118,
+      228,
+      238,
+      243
+    ],
+    "fusion": [
+      -44,
+      118,
+      125,
+      228,
+      238,
+      243
+    ]
+  },
+  "re2tt_ts-route-service_cpu_2": {
+    "history": [],
+    "lstm": [
+      41
+    ],
+    "fusion": [
+      41
+    ]
+  },
+  "re2tt_ts-route-service_cpu_3": {
+    "history": [],
+    "lstm": [
+      -296,
+      -291,
+      -62,
+      -7,
+      -1,
+      4,
+      23
+    ],
+    "fusion": [
+      -296,
+      -291,
+      -62,
+      -7,
+      -1,
+      4,
+      23
+    ]
+  },
+  "re2tt_ts-route-service_mem_2": {
+    "history": [
+      48
+    ],
+    "lstm": [
+      22
+    ],
+    "fusion": [
+      22,
+      48
+    ]
+  },
+  "re2tt_ts-route-service_mem_3": {
+    "history": [
+      42
+    ],
+    "lstm": [
+      15
+    ],
+    "fusion": [
+      15,
+      42
+    ]
+  },
+  "re2tt_ts-route-service_disk_2": {
+    "history": [
+      13
+    ],
+    "lstm": [
+      7
+    ],
+    "fusion": [
+      7,
+      13
+    ]
+  },
+  "re2tt_ts-route-service_socket_2": {
+    "history": [],
+    "lstm": [
+      36,
+      216
+    ],
+    "fusion": [
+      36,
+      216
+    ]
+  },
+  "re2tt_ts-route-service_socket_3": {
+    "history": [
+      42
+    ],
+    "lstm": [
+      34
+    ],
+    "fusion": [
+      34,
+      42
+    ]
+  },
+  "re2tt_ts-route-service_delay_2": {
+    "history": [
+      28
+    ],
+    "lstm": [
+      -278,
+      31,
+      33
+    ],
+    "fusion": [
+      -278,
+      28,
+      31,
+      33
+    ]
+  },
+  "re2tt_ts-route-service_delay_3": {
+    "history": [
+      40
+    ],
+    "lstm": [
+      27
+    ],
+    "fusion": [
+      27,
+      40
+    ]
+  },
+  "re2tt_ts-route-service_loss_2": {
+    "history": [
+      52,
+      125,
+      189,
+      244
+    ],
+    "lstm": [
+      45
+    ],
+    "fusion": [
+      45,
+      52,
+      125,
+      189,
+      244
+    ]
+  },
+  "re2tt_ts-route-service_loss_3": {
+    "history": [],
+    "lstm": [
+      82,
+      87,
+      252
+    ],
+    "fusion": [
+      82,
+      87,
+      252
+    ]
+  },
+  "re2tt_ts-train-service_cpu_2": {
+    "history": [
+      79
+    ],
+    "lstm": [
+      45,
+      48
+    ],
+    "fusion": [
+      45,
+      48,
+      79
+    ]
+  },
+  "re2tt_ts-train-service_cpu_3": {
+    "history": [],
+    "lstm": [
+      49,
+      51
+    ],
+    "fusion": [
+      49,
+      51
+    ]
+  },
+  "re2tt_ts-train-service_mem_2": {
+    "history": [
+      22,
+      87
+    ],
+    "lstm": [
+      -212,
+      36
+    ],
+    "fusion": [
+      -212,
+      22,
+      36,
+      87
+    ]
+  },
+  "re2tt_ts-train-service_mem_3": {
+    "history": [
+      10
+    ],
+    "lstm": [
+      12
+    ],
+    "fusion": [
+      10,
+      12
+    ]
+  },
+  "re2tt_ts-train-service_disk_2": {
+    "history": [
+      14
+    ],
+    "lstm": [
+      -49,
+      -14,
+      12
+    ],
+    "fusion": [
+      -49,
+      -14,
+      12,
+      14
+    ]
+  },
+  "re2tt_ts-train-service_disk_3": {
+    "history": [
+      18
+    ],
+    "lstm": [
+      22,
+      26
+    ],
+    "fusion": [
+      18,
+      22,
+      26
+    ]
+  },
+  "re2tt_ts-train-service_socket_2": {
+    "history": [
+      32
+    ],
+    "lstm": [
+      29,
+      32
+    ],
+    "fusion": [
+      29,
+      32
+    ]
+  },
+  "re2tt_ts-train-service_socket_3": {
+    "history": [],
+    "lstm": [
+      45
+    ],
+    "fusion": [
+      45
+    ]
+  },
+  "re2tt_ts-train-service_delay_2": {
+    "history": [
+      20
+    ],
+    "lstm": [
+      28
+    ],
+    "fusion": [
+      20,
+      28
+    ]
+  },
+  "re2tt_ts-train-service_delay_3": {
+    "history": [
+      20
+    ],
+    "lstm": [
+      34
+    ],
+    "fusion": [
+      20,
+      34
+    ]
+  },
+  "re2tt_ts-train-service_loss_2": {
+    "history": [
+      46
+    ],
+    "lstm": [
+      42
+    ],
+    "fusion": [
+      42,
+      46
+    ]
+  },
+  "re2tt_ts-train-service_loss_3": {
+    "history": [
+      35
+    ],
+    "lstm": [
+      43
+    ],
+    "fusion": [
+      35,
+      43
+    ]
+  },
+  "re2tt_ts-travel-service_cpu_2": {
+    "history": [],
+    "lstm": [
+      57,
+      59
+    ],
+    "fusion": [
+      57,
+      59
+    ]
+  },
+  "re2tt_ts-travel-service_cpu_3": {
+    "history": [],
+    "lstm": [
+      60
+    ],
+    "fusion": [
+      60
+    ]
+  },
+  "re2tt_ts-travel-service_disk_2": {
+    "history": [],
+    "lstm": [
+      31
+    ],
+    "fusion": [
+      31
+    ]
+  },
+  "re2tt_ts-travel-service_disk_3": {
+    "history": [
+      8
+    ],
+    "lstm": [
+      -61,
+      -57,
+      -51,
+      -47,
+      -41,
+      3
+    ],
+    "fusion": [
+      -61,
+      -57,
+      -51,
+      -47,
+      -41,
+      3,
+      8
+    ]
+  },
+  "re2tt_ts-travel-service_socket_1": {
+    "history": [],
+    "lstm": [
+      22
+    ],
+    "fusion": [
+      22
+    ]
+  },
+  "re2tt_ts-travel-service_socket_2": {
+    "history": [],
+    "lstm": [
+      38
+    ],
+    "fusion": [
+      38
+    ]
+  },
+  "re2tt_ts-travel-service_socket_3": {
+    "history": [],
+    "lstm": [
+      36
+    ],
+    "fusion": [
+      36
+    ]
+  },
+  "re2tt_ts-travel-service_delay_2": {
+    "history": [
+      34
+    ],
+    "lstm": [
+      29
+    ],
+    "fusion": [
+      29,
+      34
+    ]
+  },
+  "re2tt_ts-travel-service_delay_3": {
+    "history": [
+      41
+    ],
+    "lstm": [
+      -233,
+      -228,
+      37
+    ],
+    "fusion": [
+      -233,
+      -228,
+      37,
+      41
+    ]
+  },
+  "re2tt_ts-travel-service_loss_2": {
+    "history": [],
+    "lstm": [
+      44,
+      47,
+      259,
+      264,
+      275,
+      294
+    ],
+    "fusion": [
+      44,
+      47,
+      259,
+      264,
+      275,
+      294
+    ]
+  },
+  "re2tt_ts-route-service_mem_1": {
+    "history": [
+      47
+    ],
+    "lstm": [
+      30
+    ],
+    "fusion": [
+      30,
+      47
+    ]
+  },
+  "re2tt_ts-route-service_disk_3": {
+    "history": [
+      20
+    ],
+    "lstm": [
+      22
+    ],
+    "fusion": [
+      20,
+      22
+    ]
+  },
+  "re2tt_ts-order-service_mem_1": {
+    "history": [
+      66,
+      108,
+      131,
+      169,
+      260
+    ],
+    "lstm": [
+      38
+    ],
+    "fusion": [
+      38,
+      66,
+      108,
+      131,
+      169,
+      260
+    ]
+  },
+  "re2tt_ts-order-service_mem_3": {
+    "history": [
+      46
+    ],
+    "lstm": [
+      -151,
+      20
+    ],
+    "fusion": [
+      -151,
+      20,
+      46
+    ]
+  },
+  "re2tt_ts-travel-service_mem_1": {
+    "history": [
+      23,
+      150
+    ],
+    "lstm": [
+      -189,
+      -20
+    ],
+    "fusion": [
+      -189,
+      -20,
+      23,
+      150
+    ]
+  },
+  "re2tt_ts-travel-service_mem_2": {
+    "history": [
+      14,
+      176
+    ],
+    "lstm": [
+      10
+    ],
+    "fusion": [
+      10,
+      14,
+      176
+    ]
+  },
+  "re2tt_ts-travel-service_mem_3": {
+    "history": [
+      12,
+      77,
+      121,
+      167,
+      216,
+      237
+    ],
+    "lstm": [
+      28
+    ],
+    "fusion": [
+      12,
+      28,
+      77,
+      121,
+      167,
+      216,
+      237
+    ]
+  },
+  "re2tt_ts-order-service_mem_2": {
+    "history": [],
+    "lstm": [
+      25
+    ],
+    "fusion": [
+      25
+    ]
+  },
+  "re2tt_ts-train-service_loss_1": {
+    "history": [
+      34
+    ],
+    "lstm": [
+      50,
+      257,
+      262
+    ],
+    "fusion": [
+      34,
+      50,
+      257,
+      262
+    ]
+  },
+  "re2tt_ts-travel-service_cpu_1": {
+    "history": [],
+    "lstm": [
+      50
+    ],
+    "fusion": [
+      50
+    ]
+  },
+  "re2tt_ts-travel-service_loss_1": {
+    "history": [
+      122
+    ],
+    "lstm": [
+      73,
+      268,
+      271
+    ],
+    "fusion": [
+      73,
+      122,
+      268,
+      271
+    ]
+  },
+  "re2tt_ts-travel-service_loss_3": {
+    "history": [
+      60
+    ],
+    "lstm": [
+      61,
+      251
+    ],
+    "fusion": [
+      60,
+      61,
+      251
+    ]
+  },
+  "re2tt_ts-auth-service_mem_3": {
+    "history": [
+      240,
+      265
+    ],
+    "lstm": [
+      31
+    ],
+    "fusion": [
+      31,
+      240,
+      265
+    ]
+  },
+  "re2tt_ts-auth-service_socket_2": {
+    "history": [],
+    "lstm": [
+      18
+    ],
+    "fusion": [
+      18
+    ]
+  },
+  "re2tt_ts-order-service_socket_3": {
+    "history": [],
+    "lstm": [
+      -276,
+      -273,
+      32
+    ],
+    "fusion": [
+      -276,
+      -273,
+      32
+    ]
+  },
+  "re2tt_ts-auth-service_delay_3": {
+    "history": [],
+    "lstm": [
+      89,
+      121,
+      178,
+      188,
+      193,
+      198,
+      203,
+      209,
+      214,
+      217,
+      238,
+      244,
+      297
+    ],
+    "fusion": [
+      89,
+      121,
+      178,
+      188,
+      193,
+      198,
+      203,
+      209,
+      214,
+      217,
+      238,
+      244,
+      297
+    ]
+  },
+  "re2ob_productcatalogservice_socket_3": {
+    "history": [],
+    "lstm": [
+      9
+    ],
+    "fusion": [
+      9
+    ]
+  },
+  "re2ob_productcatalogservice_delay_2": {
+    "history": [],
+    "lstm": [
+      18
+    ],
+    "fusion": [
+      18
+    ]
+  },
+  "re2ob_productcatalogservice_delay_3": {
+    "history": [],
+    "lstm": [
+      15
+    ],
+    "fusion": [
+      15
+    ]
+  },
+  "re2ob_productcatalogservice_loss_2": {
+    "history": [],
+    "lstm": [
+      25
+    ],
+    "fusion": [
+      25
+    ]
+  },
+  "re2ob_recommendationservice_cpu_2": {
+    "history": [],
+    "lstm": [
+      21
+    ],
+    "fusion": [
+      21
+    ]
+  },
+  "re2ob_recommendationservice_cpu_3": {
+    "history": [],
+    "lstm": [
+      17
+    ],
+    "fusion": [
+      17
+    ]
+  },
+  "re2ob_recommendationservice_mem_2": {
+    "history": [],
+    "lstm": [
+      15
+    ],
+    "fusion": [
+      15
+    ]
+  },
+  "re2ob_recommendationservice_mem_3": {
+    "history": [],
+    "lstm": [
+      4
+    ],
+    "fusion": [
+      4
+    ]
+  },
+  "re2ob_recommendationservice_disk_2": {
+    "history": [],
+    "lstm": [
+      18
+    ],
+    "fusion": [
+      18
+    ]
+  },
+  "re2ob_recommendationservice_disk_3": {
+    "history": [],
+    "lstm": [
+      6
+    ],
+    "fusion": [
+      6
+    ]
+  },
+  "re2ob_recommendationservice_socket_2": {
+    "history": [],
+    "lstm": [
+      17,
+      258,
+      261
+    ],
+    "fusion": [
+      17,
+      258,
+      261
+    ]
+  },
+  "re2ob_recommendationservice_socket_3": {
+    "history": [],
+    "lstm": [
+      14,
+      229
+    ],
+    "fusion": [
+      14,
+      229
+    ]
+  },
+  "re2ob_recommendationservice_delay_2": {
+    "history": [],
+    "lstm": [
+      4
+    ],
+    "fusion": [
+      4
+    ]
+  },
+  "re2ob_recommendationservice_delay_3": {
+    "history": [],
+    "lstm": [
+      17
+    ],
+    "fusion": [
+      17
+    ]
+  },
+  "re2ob_recommendationservice_loss_2": {
+    "history": [],
+    "lstm": [
+      25
+    ],
+    "fusion": [
+      25
+    ]
+  },
+  "re2ob_emailservice_cpu_2": {
+    "history": [],
+    "lstm": [
+      10
+    ],
+    "fusion": [
+      10
+    ]
+  },
+  "re2ob_emailservice_cpu_3": {
+    "history": [],
+    "lstm": [
+      15
+    ],
+    "fusion": [
+      15
+    ]
+  },
+  "re2ob_emailservice_mem_2": {
+    "history": [],
+    "lstm": [
+      2,
+      5
+    ],
+    "fusion": [
+      2,
+      5
+    ]
+  },
+  "re2ob_emailservice_mem_3": {
+    "history": [],
+    "lstm": [
+      12
+    ],
+    "fusion": [
+      12
+    ]
+  },
+  "re2ob_emailservice_disk_2": {
+    "history": [],
+    "lstm": [
+      17
+    ],
+    "fusion": [
+      17
+    ]
+  },
+  "re2ob_checkoutservice_cpu_3": {
+    "history": [],
+    "lstm": [
+      10
+    ],
+    "fusion": [
+      10
+    ]
+  },
+  "re2ob_checkoutservice_mem_2": {
+    "history": [],
+    "lstm": [
+      6
+    ],
+    "fusion": [
+      6
+    ]
+  },
+  "re2ob_checkoutservice_mem_3": {
+    "history": [],
+    "lstm": [
+      12
+    ],
+    "fusion": [
+      12
+    ]
+  },
+  "re2ob_checkoutservice_socket_1": {
+    "history": [],
+    "lstm": [
+      7
+    ],
+    "fusion": [
+      7
+    ]
+  },
+  "re2ob_checkoutservice_socket_2": {
+    "history": [],
+    "lstm": [
+      14
+    ],
+    "fusion": [
+      14
+    ]
+  },
+  "re2ob_checkoutservice_socket_3": {
+    "history": [],
+    "lstm": [
+      10
+    ],
+    "fusion": [
+      10
+    ]
+  },
+  "re2ob_checkoutservice_delay_1": {
+    "history": [],
+    "lstm": [
+      22,
+      27
+    ],
+    "fusion": [
+      22,
+      27
+    ]
+  },
+  "re2ob_checkoutservice_delay_2": {
+    "history": [],
+    "lstm": [
+      32,
+      37
+    ],
+    "fusion": [
+      32,
+      37
+    ]
+  },
+  "re2ob_checkoutservice_delay_3": {
+    "history": [],
+    "lstm": [
+      31
+    ],
+    "fusion": [
+      31
+    ]
+  },
+  "re2ob_checkoutservice_loss_2": {
+    "history": [],
+    "lstm": [
+      41,
+      44
+    ],
+    "fusion": [
+      41,
+      44
+    ]
+  },
+  "re2ob_currencyservice_cpu_1": {
+    "history": [],
+    "lstm": [
+      64,
+      211,
+      284
+    ],
+    "fusion": [
+      64,
+      211,
+      284
+    ]
+  },
+  "re2ob_currencyservice_cpu_2": {
+    "history": [],
+    "lstm": [
+      42,
+      44,
+      192,
+      245,
+      249,
+      287
+    ],
+    "fusion": [
+      42,
+      44,
+      192,
+      245,
+      249,
+      287
+    ]
+  },
+  "re2ob_currencyservice_cpu_3": {
+    "history": [],
+    "lstm": [
+      63,
+      94
+    ],
+    "fusion": [
+      63,
+      94
+    ]
+  },
+  "re2ob_currencyservice_mem_3": {
+    "history": [],
+    "lstm": [
+      8
+    ],
+    "fusion": [
+      8
+    ]
+  },
+  "re2ob_currencyservice_disk_2": {
+    "history": [],
+    "lstm": [
+      14
+    ],
+    "fusion": [
+      14
+    ]
+  },
+  "re2ob_currencyservice_disk_3": {
+    "history": [],
+    "lstm": [
+      19
+    ],
+    "fusion": [
+      19
+    ]
+  },
+  "re2ob_currencyservice_socket_2": {
+    "history": [],
+    "lstm": [
+      8
+    ],
+    "fusion": [
+      8
+    ]
+  },
+  "re2ob_currencyservice_socket_3": {
+    "history": [],
+    "lstm": [
+      12
+    ],
+    "fusion": [
+      12
+    ]
+  },
+  "re2ob_currencyservice_delay_1": {
+    "history": [],
+    "lstm": [
+      44
+    ],
+    "fusion": [
+      44
+    ]
+  },
+  "re2ob_currencyservice_delay_2": {
+    "history": [],
+    "lstm": [
+      24,
+      27,
+      35,
+      40
+    ],
+    "fusion": [
+      24,
+      27,
+      35,
+      40
+    ]
+  },
+  "re2ob_currencyservice_delay_3": {
+    "history": [],
+    "lstm": [
+      -264,
+      -256,
+      37
+    ],
+    "fusion": [
+      -264,
+      -256,
+      37
+    ]
+  },
+  "re2ob_currencyservice_loss_2": {
+    "history": [],
+    "lstm": [
+      32
+    ],
+    "fusion": [
+      32
+    ]
+  },
+  "re2ob_currencyservice_loss_3": {
+    "history": [],
+    "lstm": [
+      50
+    ],
+    "fusion": [
+      50
+    ]
+  },
+  "re2ob_productcatalogservice_loss_3": {
+    "history": [],
+    "lstm": [
+      -166,
+      4
+    ],
+    "fusion": [
+      -166,
+      4
+    ]
+  },
+  "re2ob_emailservice_disk_3": {
+    "history": [],
+    "lstm": [
+      -282,
+      -126,
+      7
+    ],
+    "fusion": [
+      -282,
+      -126,
+      7
+    ]
+  },
+  "re2ob_emailservice_socket_1": {
+    "history": [],
+    "lstm": [
+      5
+    ],
+    "fusion": [
+      5
+    ]
+  },
+  "re2ob_emailservice_socket_2": {
+    "history": [],
+    "lstm": [
+      15
+    ],
+    "fusion": [
+      15
+    ]
+  },
+  "re2ob_emailservice_socket_3": {
+    "history": [],
+    "lstm": [
+      13,
+      286,
+      291,
+      298
+    ],
+    "fusion": [
+      13,
+      286,
+      291,
+      298
+    ]
+  },
+  "re2ob_emailservice_delay_1": {
+    "history": [],
+    "lstm": [
+      21
+    ],
+    "fusion": [
+      21
+    ]
+  },
+  "re2ob_emailservice_delay_2": {
+    "history": [],
+    "lstm": [
+      38
+    ],
+    "fusion": [
+      38
+    ]
+  },
+  "re2ob_emailservice_delay_3": {
+    "history": [],
+    "lstm": [
+      21
+    ],
+    "fusion": [
+      21
+    ]
+  },
+  "re2ob_emailservice_loss_2": {
+    "history": [],
+    "lstm": [
+      51,
+      136,
+      186,
+      201
+    ],
+    "fusion": [
+      51,
+      136,
+      186,
+      201
+    ]
+  },
+  "re2ob_emailservice_loss_3": {
+    "history": [],
+    "lstm": [
+      42
+    ],
+    "fusion": [
+      42
+    ]
+  },
+  "re2ob_currencyservice_mem_2": {
+    "history": [],
+    "lstm": [
+      20
+    ],
+    "fusion": [
+      20
+    ]
+  },
+  "re2ob_recommendationservice_loss_3": {
+    "history": [],
+    "lstm": [
+      19
+    ],
+    "fusion": [
+      19
+    ]
+  },
+  "re2ob_checkoutservice_disk_2": {
+    "history": [],
+    "lstm": [
+      9
+    ],
+    "fusion": [
+      9
+    ]
+  },
+  "re2ob_checkoutservice_disk_3": {
+    "history": [],
+    "lstm": [
+      16
+    ],
+    "fusion": [
+      16
+    ]
+  },
+  "re2ob_productcatalogservice_disk_3": {
+    "history": [],
+    "lstm": [
+      11
+    ],
+    "fusion": [
+      11
+    ]
+  },
+  "re2ob_checkoutservice_cpu_2": {
+    "history": [],
+    "lstm": [
+      24
+    ],
+    "fusion": [
+      24
+    ]
+  },
+  "re2ob_checkoutservice_loss_3": {
+    "history": [],
+    "lstm": [
+      40
+    ],
+    "fusion": [
+      40
+    ]
+  }
+}
